@@ -4,7 +4,7 @@ export interface Product {
   tagline: string;
   price: number;
   category: string;
-  emoji: string;
+  image: string;
   description: string;
   specs: string[];
 }
@@ -16,7 +16,7 @@ export const products: Product[] = [
     tagline: "Move freely. Go further.",
     price: 129,
     category: "Footwear",
-    emoji: "👟",
+    image: "/products/wave-runner.jpg",
     description: "Comfortable running shoes made for daily use and long walks.",
     specs: ["Lightweight design", "Breathable material", "Flexible sole"],
   },
@@ -26,7 +26,7 @@ export const products: Product[] = [
     tagline: "Sound without limits.",
     price: 89,
     category: "Audio",
-    emoji: "🎧",
+    image: "/products/pulse-buds.jpg",
     description: "Wireless earbuds with clear sound and a compact charging case.",
     specs: ["Bluetooth connection", "Touch controls", "Long battery life"],
   },
@@ -36,7 +36,7 @@ export const products: Product[] = [
     tagline: "Stay connected.",
     price: 159,
     category: "Wearables",
-    emoji: "⌚",
+    image: "/products/smart-watch.jpg",
     description: "A smart watch to track your activity and daily routine.",
     specs: ["Activity tracking", "Heart rate monitor", "Water resistant"],
   },
@@ -46,7 +46,7 @@ export const products: Product[] = [
     tagline: "See the world differently.",
     price: 199,
     category: "Gadgets",
-    emoji: "🚁",
+    image: "/products/mini-drone.jpg",
     description: "A compact drone for fun flights and aerial photos.",
     specs: ["Compact design", "HD camera", "Easy controls"],
   },
@@ -56,7 +56,7 @@ export const products: Product[] = [
     tagline: "Your style. Your streets.",
     price: 109,
     category: "Footwear",
-    emoji: "👞",
+    image: "/products/street-sneakers.jpg",
     description: "Everyday sneakers that match comfort with street style.",
     specs: ["Soft cushioning", "Durable upper", "Rubber outsole"],
   },
@@ -66,7 +66,7 @@ export const products: Product[] = [
     tagline: "Bring the beat.",
     price: 119,
     category: "Audio",
-    emoji: "🔊",
+    image: "/products/boom-speaker.jpg",
     description: "A portable speaker made for music at home or outdoors.",
     specs: ["Portable design", "Wireless audio", "Rechargeable battery"],
   },

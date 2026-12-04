@@ -1,6 +1,25 @@
 
+import type { Metadata } from "next";
+import dynamic from "next/dynamic";
 import ProductCard from "./components/ProductCard";
 import { products } from "./data/products";
+
+const ProductSpecsGuide = dynamic(
+  () => import("./components/ProductSpecsGuide"),
+  {
+    loading: () => (
+      <section className="specs-guide-loading" role="status" aria-live="polite">
+        Loading product specifications...
+      </section>
+    ),
+  },
+);
+
+export const metadata: Metadata = {
+  title: "Explore Products | ShipYard",
+  description:
+    "Discover ShipYard's collection of footwear, audio, wearables, and gadgets, with details to help find your next everyday essential.",
+};
 
 export default function Home() {
   return (
@@ -29,6 +48,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <ProductSpecsGuide />
     </main>
   );
 }

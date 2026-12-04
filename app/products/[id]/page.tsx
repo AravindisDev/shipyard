@@ -1,5 +1,7 @@
 
+import Image from "next/image";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getProduct, products } from "../../data/products";
 
@@ -15,6 +17,25 @@ export function generateStaticParams() {
   return products.map((product) => ({
     id: product.id,
   }));
+}
+
+export async function generateMetadata({
+  params,
+}: ProductPageProps): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return {
+      title: "Product not found | ShipYard",
+      description: "The product you are looking for is not in the ShipYard catalog.",
+    };
+  }
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: `${product.tagline} ${product.description}`,
+  };
 }
 
 // Product detail page.
@@ -37,7 +58,14 @@ export default async function ProductPage({
 
       <div className="detail-card">
         <div className="detail-image">
-          <span>{product.emoji}</span>
+          <Image
+            src={product.image}
+            alt={product.name}
+            width={1000}
+            height={1000}
+            sizes="(max-width: 800px) 90vw, 45vw"
+            className="detail-product-image"
+          />
         </div>
 
         <div className="detail-info">
