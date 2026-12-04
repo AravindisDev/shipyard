@@ -12,7 +12,7 @@ export default function ProductCard({ product }: ProductCardProps) {
     <Link href={`/products/${product.id}`} className="product-card">
       <div className="product-image">
         <Image
-          src={product.image}
+          src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${product.image}`}
           alt={product.name}
           width={800}
           height={600}
