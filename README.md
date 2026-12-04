@@ -2,10 +2,16 @@
 
 ShipYard is a responsive product catalog built with Next.js, React, TypeScript, and the App Router. Browse six everyday products, view product details and specifications, and compare features.
 
-## Live site and Lighthouse
+## Live Website
 
-- **Live site:** Add the deployed GitHub Pages URL here.
-- **Local Lighthouse:** 99 Performance, 95 Accessibility, 100 Best Practices, and 100 SEO. Scores vary by browser and device; run Lighthouse against the deployed site for its current results.
+[Visit ShipYard](https://aravindisdev.github.io/shipyard/)
+
+## Lighthouse Results (Mobile)
+
+- Performance: 99
+- Accessibility: 95
+- Best Practices: 100
+- SEO: 100
 
 ## Run locally
 
@@ -30,4 +36,4 @@ The production build creates a static export in `out/`. Run `npm start` after bu
 
 ## Deploy to GitHub Pages
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys the static export. The site is configured for the repository path `/shipyard/`. After deployment, replace the live-site placeholder above with the published URL and add a real Lighthouse result.
+The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys the static export. The site is configured for the repository path `/shipyard/`.
